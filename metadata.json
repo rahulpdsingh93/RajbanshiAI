@@ -1,0 +1,12 @@
+{
+  "name": "RajbanshiAI",
+  "description": "Next-generation intelligent platform specialized in Rajbanshi culture and global AI capabilities.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
